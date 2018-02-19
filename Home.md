@@ -1,1 +1,1 @@
-Welcome to the DMI wiki!
+1.Orģinālfunkcija
