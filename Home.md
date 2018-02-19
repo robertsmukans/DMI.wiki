@@ -1,2 +1,3 @@
-# 1.Orģinālfunkcija
-## 2.Atvasinātā funkcija
+#   1 R ievadkurss
+##  2.Orģinālfunkcija
+### 3.Atvasinātā funkcija
