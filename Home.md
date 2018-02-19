@@ -1,2 +1,2 @@
-1.Orģinālfunkcija
-2.Atvasinātā funkcija
+# 1.Orģinālfunkcija
+## 2.Atvasinātā funkcija
